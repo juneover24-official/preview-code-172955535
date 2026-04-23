@@ -1,20 +1,8 @@
 {
   "qq_number": "172955535",
   "group_number": "1028628329",
-  "updated_at": "2026-04-22T16:19:15.976772",
+  "updated_at": "2026-04-23T15:52:36.598373",
   "skins": [
-    {
-      "name": "青尘の掉落1",
-      "file": "青尘の掉落1.bds",
-      "thumb": "青尘の掉落1.bds_py_26_default_thumb.png",
-      "full": "青尘の掉落1.bds_py_26_default.png"
-    },
-    {
-      "name": "青尘の掉落2",
-      "file": "青尘の掉落2.bds",
-      "thumb": "青尘の掉落2.bds_py_26_default_thumb.png",
-      "full": "青尘の掉落2.bds_py_26_default.png"
-    },
     {
       "name": "青尘の掉落1",
       "file": "青尘の掉落1.bdi",
@@ -26,6 +14,18 @@
       "file": "青尘の掉落2.bdi",
       "thumb": "青尘の掉落2.bdi_py_26_default_thumb.png",
       "full": "青尘の掉落2.bdi_py_26_default.png"
+    },
+    {
+      "name": "青尘の掉落1",
+      "file": "青尘の掉落1.bds",
+      "thumb": "青尘の掉落1.bds_py_26_default_thumb.png",
+      "full": "青尘の掉落1.bds_py_26_default.png"
+    },
+    {
+      "name": "青尘の掉落2",
+      "file": "青尘の掉落2.bds",
+      "thumb": "青尘の掉落2.bds_py_26_default_thumb.png",
+      "full": "青尘の掉落2.bds_py_26_default.png"
     }
   ]
 }
